@@ -1,0 +1,148 @@
+/* ページ全体 */
+
+body {
+
+    margin: 0;
+
+    font-family: "Yu Gothic", sans-serif;
+
+    background: linear-gradient(to bottom,
+    #d8f3dc,
+    #ffffff);
+
+}
+
+
+/* 全体 */
+
+.container {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+}
+
+
+/* タイトル */
+
+h1 {
+
+    font-size: 50px;
+
+    color: #1b5e20;
+
+}
+
+
+/* サブタイトル */
+
+.subtitle {
+
+    font-size: 22px;
+
+    color: #444;
+
+    margin-bottom: 40px;
+
+}
+
+
+/* ボタンを縦に並べる */
+
+.menu {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+/* ボタン */
+
+button {
+
+    padding: 18px;
+
+    font-size: 22px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    background: #2e7d32;
+
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+
+/* マウスを乗せた時 */
+
+button:hover {
+
+    background: #43a047;
+
+    transform: scale(1.05);
+
+}
+
+
+/* バージョン */
+
+.version {
+
+    margin-top: 40px;
+
+    color: gray;
+
+}
+
+/* 発音の森 */
+
+.area-card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+.area-card h2 {
+
+    color: #1b5e20;
+
+}
+
+.locked-card {
+
+    background: #eeeeee;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 15px;
+
+    color: #777;
+
+    font-size: 20px;
+
+}
